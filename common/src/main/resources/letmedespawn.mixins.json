@@ -6,6 +6,7 @@
   "client": [
   ],
   "mixins": [
+    "CommandsMixin",
     "MobMixin"
   ],
   "injectors": {
