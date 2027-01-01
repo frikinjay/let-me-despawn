@@ -42,7 +42,6 @@ public final class LetMeDespawn {
             nbt = new CompoundTag();
         }
         nbt.putBoolean("picked", true);
-        itemStack.set(DataComponents.CUSTOM_DATA, CustomData.of(nbt));
         Almanac.pickedItems = true;
         entity.persistenceRequired = LetMeDespawn.config.getMobNames().contains(entity.level().registryAccess().registryOrThrow(Registries.ENTITY_TYPE).getKey(entity.getType()).toString()) || !hasDespawnableName(entity);
     }

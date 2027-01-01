@@ -43,6 +43,7 @@ processResources {
 shadowJar {
     configurations = [project.configurations.shadowBundle]
     archiveClassifier = 'dev-shadow'
+    relocate 'com.frikinjay.almanac', 'com.frikinjay.letmedespawn.almanac'
 }
 
 remapJar {
